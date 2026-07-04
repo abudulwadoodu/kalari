@@ -1,0 +1,36 @@
+[
+  { "day": "Monday",    "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "4:30 PM - 5:30 PM", "program": "Kids Kalari" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Tuesday",   "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "5:30 PM - 6:30 PM", "program": "Women's Self-Defense" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Wednesday", "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "4:30 PM - 5:30 PM", "program": "Kids Kalari" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Thursday",  "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "5:30 PM - 6:30 PM", "program": "Women's Self-Defense" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Friday",    "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "4:30 PM - 5:30 PM", "program": "Kids Kalari" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Saturday",  "slots": [
+    { "time": "6:00 AM - 7:30 AM", "program": "Teens & Adults" },
+    { "time": "5:30 PM - 6:30 PM", "program": "Women's Self-Defense" },
+    { "time": "6:00 PM - 7:30 PM", "program": "Teens & Adults" }
+  ]},
+  { "day": "Sunday",    "slots": [
+    { "time": "7:00 AM - 9:00 AM", "program": "Advanced Weapons Training (By invitation)" },
+    { "time": "9:00 AM - 1:00 PM", "program": "Marma Therapy (By appointment)" }
+  ]}
+]

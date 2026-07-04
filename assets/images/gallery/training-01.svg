@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#c9972f"/>
+  <rect width="1200" height="900" fill="none" stroke="#e8c477" stroke-width="4"/>
+  <text x="50%" y="50%" font-family="Georgia, serif" font-size="54" fill="#faf3e7" text-anchor="middle" dominant-baseline="middle">Training 1</text>
+</svg>

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /data/
+Disallow: /admin/
+Disallow: /uploads/
+
+Sitemap: https://www.bogarveeramarmakalari.example/sitemap.xml

@@ -1,0 +1,13 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# runtime uploads (keep the protective .htaccess)
+uploads/*
+!uploads/.htaccess

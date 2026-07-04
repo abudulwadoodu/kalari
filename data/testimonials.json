@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Anjali Menon",
+    "role": "Student, 2 years",
+    "photo": "/assets/images/testimonials/anjali.svg",
+    "rating": 5,
+    "quote": "Training here transformed my confidence and flexibility. The Gurukkal's guidance is patient and rooted in real tradition, not just fitness trends."
+  },
+  {
+    "name": "Rahul Nair",
+    "role": "Parent of student",
+    "photo": "/assets/images/testimonials/rahul.svg",
+    "rating": 5,
+    "quote": "My son has grown so much in discipline and focus since joining the kids' program. The academy feels like a second family."
+  },
+  {
+    "name": "Priya Pillai",
+    "role": "Women's Self-Defense graduate",
+    "photo": "/assets/images/testimonials/priya.svg",
+    "rating": 5,
+    "quote": "The self-defense course gave me practical skills and real confidence walking home at night. Highly recommend to every woman."
+  },
+  {
+    "name": "David Thomas",
+    "role": "International student",
+    "photo": "/assets/images/testimonials/david.svg",
+    "rating": 4,
+    "quote": "I travelled from the UK specifically to train in authentic Kalaripayattu. This academy exceeded every expectation."
+  },
+  {
+    "name": "Suresh Kumar",
+    "role": "Marma Therapy patient",
+    "photo": "/assets/images/testimonials/suresh.svg",
+    "rating": 5,
+    "quote": "The Marma Therapy sessions here are administered with real traditional knowledge and care. It's clear this is a lifelong practice, not a side offering."
+  }
+]

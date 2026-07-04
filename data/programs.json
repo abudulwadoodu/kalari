@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kids",
+    "title": "Kids Kalari (Ages 6-12)",
+    "icon": "fa-child-reaching",
+    "description": "A foundational program building flexibility, discipline, and focus through traditional Kalari exercises adapted for children.",
+    "duration": "3 months per level",
+    "level": "Beginner",
+    "schedule": "Mon, Wed, Fri — 4:30 PM"
+  },
+  {
+    "id": "teens-adults",
+    "title": "Teens & Adults",
+    "icon": "fa-person-running",
+    "description": "Complete training in Meithari (body conditioning), Kolthari (wooden weapons), Angathari (metal weapons), and Verumkai (empty-hand combat).",
+    "duration": "6 months per level",
+    "level": "Beginner to Advanced",
+    "schedule": "Mon-Sat — 6:00 AM & 6:00 PM"
+  },
+  {
+    "id": "women-self-defense",
+    "title": "Women's Self-Defense",
+    "icon": "fa-hand-fist",
+    "description": "A focused program teaching practical self-defense techniques rooted in Kalaripayattu, for confidence and personal safety.",
+    "duration": "6 weeks",
+    "level": "All levels",
+    "schedule": "Tue, Thu, Sat — 5:30 PM"
+  },
+  {
+    "id": "marma-therapy",
+    "title": "Marma Therapy",
+    "icon": "fa-hands-holding-circle",
+    "description": "Traditional Kalari massage and Marma therapy sessions for injury recovery, flexibility, and general wellness.",
+    "duration": "By appointment",
+    "level": "N/A",
+    "schedule": "Daily — 9:00 AM to 1:00 PM"
+  },
+  {
+    "id": "weapons-training",
+    "title": "Advanced Weapons Training",
+    "icon": "fa-khanda",
+    "description": "In-depth training with traditional weapons including Urumi (flexible sword), Val (sword), and Paricha (shield), for advanced practitioners.",
+    "duration": "1 year",
+    "level": "Advanced",
+    "schedule": "By invitation, Sun — 7:00 AM"
+  },
+  {
+    "id": "online-classes",
+    "title": "Online Foundation Classes",
+    "icon": "fa-video",
+    "description": "Live-streamed introductory classes covering conditioning and basic forms for students unable to attend in person. (Coming soon)",
+    "duration": "Ongoing",
+    "level": "Beginner",
+    "schedule": "Coming soon"
+  }
+]

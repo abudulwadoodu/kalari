@@ -1,0 +1,38 @@
+[
+  {
+    "id": "history-of-kalaripayattu",
+    "title": "The Untold History of Kalaripayattu",
+    "date": "2026-06-01",
+    "author": "Gurukkal Raghavan Nair",
+    "image": "/assets/images/blog/history.svg",
+    "excerpt": "Explore the ancient roots of Kalaripayattu, believed to be one of the oldest martial arts in the world, born in the temples and battlefields of Kerala.",
+    "tags": ["History", "Tradition"]
+  },
+  {
+    "id": "benefits-of-kalari-training",
+    "title": "5 Health Benefits of Kalaripayattu Training",
+    "date": "2026-05-15",
+    "author": "Academy Team",
+    "image": "/assets/images/blog/benefits.svg",
+    "excerpt": "From flexibility to mental discipline, discover why this ancient art remains one of the most complete physical training systems today.",
+    "tags": ["Health", "Training"]
+  },
+  {
+    "id": "marma-therapy-explained",
+    "title": "Understanding Marma Therapy: Kalari's Healing Tradition",
+    "date": "2026-04-22",
+    "author": "Gurukkal Raghavan Nair",
+    "image": "/assets/images/blog/marma.svg",
+    "excerpt": "Marma therapy is a lesser-known but powerful part of the Kalari tradition, used to treat injuries and restore balance to the body.",
+    "tags": ["Wellness", "Tradition"]
+  },
+  {
+    "id": "choosing-first-kalari",
+    "title": "How to Choose the Right Kalari School",
+    "date": "2026-03-10",
+    "author": "Academy Team",
+    "image": "/assets/images/blog/choosing-school.svg",
+    "excerpt": "Not all Kalari schools are the same. Here's what to look for when choosing where to begin your martial arts journey in Kerala.",
+    "tags": ["Guide"]
+  }
+]

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#3b2418"/>
+  <rect width="400" height="300" fill="none" stroke="#e8c477" stroke-width="4"/>
+  <text x="50%" y="50%" font-family="Georgia, serif" font-size="18" fill="#faf3e7" text-anchor="middle" dominant-baseline="middle">Kids</text>
+</svg>

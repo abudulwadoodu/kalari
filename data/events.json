@@ -1,0 +1,42 @@
+[
+  {
+    "id": "annual-day-2026",
+    "title": "Annual Kalari Demonstration Day",
+    "date": "2026-08-15",
+    "time": "5:00 PM",
+    "location": "Bogar Veera Marma Kalari, Paravila",
+    "image": "/assets/images/events/annual-day.svg",
+    "excerpt": "Our biggest event of the year — students of all levels demonstrate forms, weapons training, and Marma Therapy awareness sessions for the public.",
+    "status": "upcoming"
+  },
+  {
+    "id": "onam-special-workshop",
+    "title": "Onam Special Workshop",
+    "date": "2026-09-05",
+    "time": "9:00 AM",
+    "location": "Bogar Veera Marma Kalari, Paravila",
+    "image": "/assets/images/events/onam-workshop.svg",
+    "excerpt": "A festive half-day workshop introducing newcomers to the basics of Kalaripayattu, followed by traditional Onam Sadya.",
+    "status": "upcoming"
+  },
+  {
+    "id": "self-defense-camp",
+    "title": "Women's Self-Defense Camp",
+    "date": "2026-07-20",
+    "time": "10:00 AM",
+    "location": "Community Hall, Paravila",
+    "image": "/assets/images/events/self-defense-camp.svg",
+    "excerpt": "A free one-day self-defense awareness camp open to women and girls in the local community.",
+    "status": "upcoming"
+  },
+  {
+    "id": "grading-ceremony-2026",
+    "title": "Belt & Grading Ceremony",
+    "date": "2026-05-10",
+    "time": "6:00 PM",
+    "location": "Bogar Veera Marma Kalari, Paravila",
+    "image": "/assets/images/events/grading-ceremony.svg",
+    "excerpt": "Students were awarded their next levels after a rigorous evaluation of forms, discipline, and weapons proficiency.",
+    "status": "past"
+  }
+]

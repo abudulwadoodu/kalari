@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bogar Veera Marma Kalari logo">
+  <circle cx="32" cy="32" r="30" fill="#7a1f2b"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#c9972f" stroke-width="2"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#c9972f" stroke-width="1" stroke-dasharray="2 3"/>
+  <path d="M32 12 L38 26 L52 28 L41 37 L44 51 L32 43 L20 51 L23 37 L12 28 L26 26 Z" fill="#e8c477"/>
+  <circle cx="32" cy="32" r="5" fill="#3b2418"/>
+</svg>
