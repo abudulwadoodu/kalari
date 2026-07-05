@@ -15,7 +15,6 @@ $year = date('Y');
         <div class="row gy-4">
           <div class="col-lg-4 col-md-6">
             <a href="<?= BASE_URL ?>/index.php" class="footer-brand">
-              <img src="<?= BASE_URL ?>/assets/images/logo.png" alt="<?= h(SITE_NAME) ?> logo" width="130" height="63" class="footer-logo">
               <span><?= h(SITE_NAME) ?></span>
             </a>
             <p class="footer-about">Preserving and teaching Kalaripayattu, Kerala's ancient martial art, alongside traditional Marma Therapy healing, with authentic tradition and modern care in Paravila, Thiruvananthapuram.</p>

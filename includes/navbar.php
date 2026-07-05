@@ -10,11 +10,11 @@ $nav_items = [
     'contact'    => ['label' => 'Contact', 'href' => '/contact.php'],
 ];
 ?>
-<header class="site-header sticky-top" id="site-header">
+<header class="site-header" id="site-header">
   <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
     <div class="container">
       <a class="navbar-brand" href="<?= BASE_URL ?>/index.php">
-        <img src="<?= BASE_URL ?>/assets/images/logo.png" alt="<?= h(SITE_NAME) ?> logo" width="180" height="120" class="brand-logo">
+        <img src="<?= BASE_URL ?>/assets/images/logo2.png" alt="<?= h(SITE_NAME) ?> logo" width="180" height="120" class="brand-logo">
         <span class="brand-text">
           <span class="brand-name"><?= h(SITE_NAME) ?></span>
           <span class="brand-tagline"><?= h(SITE_TAGLINE) ?></span>
@@ -31,7 +31,7 @@ $nav_items = [
           </li>
           <?php endforeach; ?>
           <li class="nav-item ms-lg-3">
-            <a class="btn btn-maroon btn-sm rounded-pill px-3 text-nowrap" href="<?= BASE_URL ?>/contact.php#enquiry">Book a Trial Class</a>
+            <a class="btn btn-maroon btn-sm rounded-pill px-4 text-nowrap" href="<?= BASE_URL ?>/contact.php#enquiry">Join Now</a>
           </li>
         </ul>
       </div>
